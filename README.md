@@ -178,10 +178,7 @@ We evaluate the quality of generated galaxies using two types of metrics:
 
 ## Citation
 
-[Category-based Galaxy Image Generation via Diffusion Models](https://arxiv.org/abs/2506.16255)
-
-If you use this work in your research, please cite:
-
+If you find **GalCatDiff** useful in your research, please cite:
 ```bibtex
 @article{fan2025category,
   title={Category-based Galaxy Image Generation via Diffusion Models},
@@ -190,6 +187,7 @@ If you use this work in your research, please cite:
   year={2025}
 }
 ```
+📄 Paper: [Category-based Galaxy Image Generation via Diffusion Models](https://arxiv.org/abs/2506.16255)
 
 ## License
 
