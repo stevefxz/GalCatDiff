@@ -7,12 +7,15 @@
 <a href="https://arxiv.org/abs/2506.16255">
 <img src="https://img.shields.io/badge/arXiv-2506.16255-b31b1b.svg">
 </a>
-<a href="https://github.com/stevefxz/GalCatDiff">
-<img src="https://img.shields.io/github/stars/stevefxz/GalCatDiff?style=social">
-</a>
+<a href="https://doi.org/10.5281/zenodo.18897649">
+<img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18897649.svg">
 <img src="https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white">
 <img src="https://img.shields.io/badge/License-MIT-green.svg">
+</a>
+<a href="https://github.com/stevefxz/GalCatDiff">
+<img src="https://img.shields.io/github/stars/stevefxz/GalCatDiff?style=social">
+</a>
 </div>
 
 GalCatDiff is a class-conditional diffusion framework for galaxy image generation.
@@ -111,7 +114,9 @@ with six galaxy morphology classes.
 The final dataset contains **14,497 images** with resolution **256×256 pixels**
 (g, r, z bands rendered as RGB).
 
-The cleaned dataset and trained model weights used in this work will be archived on Zenodo and the DOI will be updated here once the archival record is created.
+You can find the **dataset**, and **pretrained models** used in this paper on Zenodo:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18897649.svg)](https://doi.org/10.5281/zenodo.18897649)
 
 ## Training
 
