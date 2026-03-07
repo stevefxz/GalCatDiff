@@ -61,12 +61,15 @@ GalCatDiff is a class-conditional diffusion model built on an enhanced U-Net bac
 
 Compared with baseline DDPM models, GalCatDiff achieves lower **FID** and reduced **Color** and **Half-Light Radius Wasserstein distances**, indicating better agreement with the flux and size distributions of real galaxies.
 
+<div align="center">
 
 | Model | FID ↓ | Color WD ↓ | HLR WD ↓ |
 |------|------|------|------|
 | AstrDDPM | 30.49 | 0.127 | 0.358 |
 | AstrDDPM + Class Embedding | 11.74 | 0.079 | 0.263 |
 | **GalCatDiff** | **5.35** | **0.040** | **0.087** |
+
+</div>
 
 The overall framework of GalCatDiff is illustrated below.
 
